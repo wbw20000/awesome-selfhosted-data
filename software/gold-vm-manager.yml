@@ -1,0 +1,11 @@
+name: Gold VM Manager
+website_url: https://goldvmmanager.com/
+source_code_url: https://github.com/wbw20000/gold-vm-manager
+description: macOS/Windows GUI manager that runs AI coding agents (Claude Code, OpenCode) inside isolated Apple Silicon VMs — each VM has its own drag-and-drop workspace, supports 5 concurrent agent sessions, and a $29 add-on exposes them as sub-agents dispatched with one-line tasks. Free open-source base.
+licenses:
+  - MIT
+platforms:
+  - unknown
+tags:
+  - Generative Artificial Intelligence (GenAI)
+icon_url: https://raw.githubusercontent.com/wbw20000/gold-vm-manager/main/assets/AppIcon.iconset/icon_512x512.png
